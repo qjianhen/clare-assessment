@@ -1,0 +1,187 @@
+{
+  "units": [
+    {
+      "unit_id": "U-1001",
+      "address": "142 Maple Street, Unit 1A",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78701",
+      "type": "apartment",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "sqft": 850,
+      "monthly_rent": 1650,
+      "status": "occupied",
+      "tenant": {
+        "name": "Sarah Chen",
+        "email": "sarah.chen@email.com",
+        "phone": "512-555-0142",
+        "lease_start": "2024-02-01",
+        "lease_end": "2025-01-31"
+      },
+      "rent_status": "current",
+      "last_payment_date": "2025-05-01",
+      "last_payment_amount": 1650,
+      "outstanding_balance": 0
+    },
+    {
+      "unit_id": "U-1002",
+      "address": "142 Maple Street, Unit 1B",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78701",
+      "type": "apartment",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "sqft": 620,
+      "monthly_rent": 1250,
+      "status": "occupied",
+      "tenant": {
+        "name": "Marcus Johnson",
+        "email": "mjohnson@email.com",
+        "phone": "512-555-0198",
+        "lease_start": "2024-06-15",
+        "lease_end": "2025-06-14"
+      },
+      "rent_status": "late",
+      "last_payment_date": "2025-04-01",
+      "last_payment_amount": 1250,
+      "outstanding_balance": 1250
+    },
+    {
+      "unit_id": "U-1003",
+      "address": "142 Maple Street, Unit 2A",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78701",
+      "type": "apartment",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1100,
+      "monthly_rent": 2100,
+      "status": "vacant",
+      "tenant": null,
+      "rent_status": "n/a",
+      "last_payment_date": null,
+      "last_payment_amount": null,
+      "outstanding_balance": 0
+    },
+    {
+      "unit_id": "U-2001",
+      "address": "87 Riverside Drive, Unit A",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78704",
+      "type": "house",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1450,
+      "monthly_rent": 2800,
+      "status": "occupied",
+      "tenant": {
+        "name": "Emily and Robert Torres",
+        "email": "etorres@email.com",
+        "phone": "512-555-0234",
+        "lease_start": "2023-09-01",
+        "lease_end": "2025-08-31"
+      },
+      "rent_status": "current",
+      "last_payment_date": "2025-05-01",
+      "last_payment_amount": 2800,
+      "outstanding_balance": 0
+    },
+    {
+      "unit_id": "U-2002",
+      "address": "87 Riverside Drive, Unit B",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78704",
+      "type": "house",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "sqft": 980,
+      "monthly_rent": 1900,
+      "status": "occupied",
+      "tenant": {
+        "name": "Alex Kim",
+        "email": "alexkim@email.com",
+        "phone": "512-555-0301",
+        "lease_start": "2025-01-01",
+        "lease_end": "2025-12-31"
+      },
+      "rent_status": "current",
+      "last_payment_date": "2025-05-03",
+      "last_payment_amount": 1900,
+      "outstanding_balance": 0
+    },
+    {
+      "unit_id": "U-3001",
+      "address": "510 Congress Ave, Suite 200",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78701",
+      "type": "commercial",
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "sqft": 600,
+      "monthly_rent": 3200,
+      "status": "occupied",
+      "tenant": {
+        "name": "Bright Horizons LLC",
+        "email": "billing@brighthorizons.io",
+        "phone": "512-555-0410",
+        "lease_start": "2024-01-01",
+        "lease_end": "2026-12-31"
+      },
+      "rent_status": "current",
+      "last_payment_date": "2025-05-01",
+      "last_payment_amount": 3200,
+      "outstanding_balance": 0
+    }
+  ],
+  "tickets": [
+    {
+      "ticket_id": "TKT-5001",
+      "unit_id": "U-1001",
+      "title": "Leaking faucet in kitchen",
+      "description": "The kitchen faucet has been dripping constantly for the past week.",
+      "status": "in_progress",
+      "priority": "medium",
+      "created_at": "2025-05-10",
+      "assigned_vendor": "Austin Plumbing Co.",
+      "notes": "Vendor scheduled for May 18"
+    },
+    {
+      "ticket_id": "TKT-5002",
+      "unit_id": "U-1002",
+      "title": "HVAC not cooling properly",
+      "description": "AC unit is running but not cooling below 78°F even on lowest setting.",
+      "status": "open",
+      "priority": "high",
+      "created_at": "2025-05-14",
+      "assigned_vendor": null,
+      "notes": ""
+    },
+    {
+      "ticket_id": "TKT-5003",
+      "unit_id": "U-2001",
+      "title": "Broken window latch on bedroom",
+      "description": "Master bedroom window latch is broken, window won't lock.",
+      "status": "resolved",
+      "priority": "high",
+      "created_at": "2025-04-28",
+      "assigned_vendor": "Fix-It Fast Handyman",
+      "notes": "Resolved on May 2. New latch installed."
+    }
+  ],
+  "billing": {
+    "account_id": "ACC-9901",
+    "plan": "Growth",
+    "billing_cycle": "monthly",
+    "next_billing_date": "2025-06-01",
+    "monthly_amount": 29.00,
+    "payment_method": "Visa ending in 4242",
+    "status": "active",
+    "trial_used": true
+  }
+}

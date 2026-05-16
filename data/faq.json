@@ -1,0 +1,152 @@
+[
+  {
+    "id": "faq-001",
+    "category": "getting-started",
+    "question": "What is PropertyPro?",
+    "answer": "PropertyPro is a SaaS platform for small landlords to manage their rental properties. It lets you track tenants, collect rent, handle maintenance requests, and store lease documents — all in one place."
+  },
+  {
+    "id": "faq-002",
+    "category": "getting-started",
+    "question": "How do I add my first property?",
+    "answer": "Go to the Properties tab and click 'Add Property'. Fill in the address, number of units, and property type. You can then add tenants and lease details to each unit individually."
+  },
+  {
+    "id": "faq-003",
+    "category": "getting-started",
+    "question": "Can I manage multiple properties?",
+    "answer": "Yes. PropertyPro supports unlimited properties on the Growth and Pro plans. The Starter plan supports up to 3 properties. All tenants, units, and leases across your portfolio are visible in a single dashboard."
+  },
+  {
+    "id": "faq-004",
+    "category": "tenants",
+    "question": "How do I add a tenant?",
+    "answer": "Navigate to a specific unit under your property, click 'Add Tenant', and enter their name, email, phone number, and lease start/end dates. The tenant will receive an email invitation to the tenant portal."
+  },
+  {
+    "id": "faq-005",
+    "category": "tenants",
+    "question": "Can tenants submit maintenance requests?",
+    "answer": "Yes. Tenants access the tenant portal at tenant.propertypro.app and can submit maintenance requests with a description and optional photos. You'll receive an email and in-app notification immediately."
+  },
+  {
+    "id": "faq-006",
+    "category": "tenants",
+    "question": "How do I remove or archive a tenant?",
+    "answer": "Go to the tenant's profile and click 'End Tenancy'. You can choose to archive the tenant record (recommended) or permanently delete it. Archived tenants are searchable for your records."
+  },
+  {
+    "id": "faq-007",
+    "category": "rent",
+    "question": "How does online rent collection work?",
+    "answer": "PropertyPro integrates with Stripe to collect rent via ACH bank transfer or credit/debit card. Tenants pay through the tenant portal and funds are deposited to your connected bank account within 2 business days for ACH and 3–5 days for card payments."
+  },
+  {
+    "id": "faq-008",
+    "category": "rent",
+    "question": "What fees does PropertyPro charge for rent collection?",
+    "answer": "ACH transfers: 0.8% per transaction (max $5). Credit/debit card: 2.9% + $0.30 per transaction. These fees are deducted before deposit. There are no monthly fees for payment processing on top of your plan cost."
+  },
+  {
+    "id": "faq-009",
+    "category": "rent",
+    "question": "Can I set up automatic rent reminders?",
+    "answer": "Yes. In Settings > Rent Reminders, you can configure automatic emails to tenants 7, 3, and 1 day before rent is due. A late payment reminder is also sent automatically if rent isn't received by the due date."
+  },
+  {
+    "id": "faq-010",
+    "category": "rent",
+    "question": "How do I record a manual cash or check payment?",
+    "answer": "Go to the tenant's lease page, click 'Record Payment', select the payment method (cash or check), enter the amount, and confirm. This keeps your rent ledger accurate even for offline payments."
+  },
+  {
+    "id": "faq-011",
+    "category": "maintenance",
+    "question": "How do I track a maintenance request?",
+    "answer": "All maintenance requests appear under the Maintenance tab. Each request has a status: Open, In Progress, or Resolved. You can assign requests to vendors, add notes, upload receipts, and mark them resolved when done."
+  },
+  {
+    "id": "faq-012",
+    "category": "maintenance",
+    "question": "Can I invite vendors or contractors to PropertyPro?",
+    "answer": "Yes. Under Settings > Vendors, you can add vendor contacts. When assigning a maintenance request to a vendor, they receive an email with the job details. Vendors don't need a PropertyPro account."
+  },
+  {
+    "id": "faq-013",
+    "category": "documents",
+    "question": "Can I store lease agreements in PropertyPro?",
+    "answer": "Yes. Upload PDF lease agreements to each unit's Documents section. PropertyPro stores them securely and you can download or share them with tenants at any time. Storage is unlimited on all plans."
+  },
+  {
+    "id": "faq-014",
+    "category": "documents",
+    "question": "Does PropertyPro support e-signatures?",
+    "answer": "E-signature is available on the Growth and Pro plans. You can send lease documents directly from PropertyPro for tenants to sign electronically. Signed copies are stored automatically."
+  },
+  {
+    "id": "faq-015",
+    "category": "billing",
+    "question": "How do I upgrade my plan?",
+    "answer": "Go to Settings > Billing and click 'Upgrade Plan'. Changes take effect immediately and you'll be charged a prorated amount for the remainder of your billing cycle."
+  },
+  {
+    "id": "faq-016",
+    "category": "billing",
+    "question": "What happens if my payment fails?",
+    "answer": "If your subscription payment fails, you'll receive an email notification. PropertyPro retries the charge after 3 and 7 days. If the third attempt fails, your account is downgraded to the free tier and your data is retained for 30 days."
+  },
+  {
+    "id": "faq-017",
+    "category": "billing",
+    "question": "Do you offer a free trial?",
+    "answer": "Yes. All new accounts start with a 14-day free trial of the Growth plan — no credit card required. After the trial, you choose a plan or your account reverts to the free Starter tier."
+  },
+  {
+    "id": "faq-018",
+    "category": "account",
+    "question": "How do I reset my password?",
+    "answer": "On the login page, click 'Forgot password?' and enter your email. You'll receive a reset link within 2 minutes. Check your spam folder if it doesn't arrive. The link expires after 30 minutes."
+  },
+  {
+    "id": "faq-019",
+    "category": "account",
+    "question": "Can I have multiple users on one account?",
+    "answer": "Yes. The Pro plan supports up to 5 team members. You can invite co-owners or property managers under Settings > Team. Each member has their own login with role-based permissions (Admin, Manager, or View-only)."
+  },
+  {
+    "id": "faq-020",
+    "category": "account",
+    "question": "How do I delete my account?",
+    "answer": "To delete your account, go to Settings > Account > Delete Account. This permanently removes all your data. If you have active tenants, you'll be prompted to notify them first. Account deletion cannot be undone."
+  },
+  {
+    "id": "faq-021",
+    "category": "integrations",
+    "question": "Does PropertyPro integrate with QuickBooks?",
+    "answer": "Yes. On the Growth and Pro plans, you can connect PropertyPro to QuickBooks Online under Settings > Integrations. Rent payments, expenses, and invoices sync automatically."
+  },
+  {
+    "id": "faq-022",
+    "category": "integrations",
+    "question": "Is there a mobile app?",
+    "answer": "PropertyPro is fully responsive and works well on mobile browsers. Native iOS and Android apps are on our roadmap for Q3 2025. For now, you can add the web app to your home screen for quick access."
+  },
+  {
+    "id": "faq-023",
+    "category": "security",
+    "question": "Is my data secure?",
+    "answer": "Yes. PropertyPro uses AES-256 encryption at rest and TLS 1.3 in transit. Payment data is handled entirely by Stripe — we never store card numbers. We are SOC 2 Type I certified and GDPR compliant."
+  },
+  {
+    "id": "faq-024",
+    "category": "support",
+    "question": "How do I contact support?",
+    "answer": "You can reach our support team via this chat, by email at support@propertypro.app, or by phone at 1-800-PROPTY (Mon–Fri, 9am–6pm ET). Pro plan users have access to priority support with a 2-hour response SLA."
+  },
+  {
+    "id": "faq-025",
+    "category": "support",
+    "question": "Where can I find tutorials and documentation?",
+    "answer": "Full documentation is available at docs.propertypro.app. We also have a YouTube channel with video walkthroughs and host monthly live Q&A webinars. Links are in the Help menu inside the app."
+  }
+]
